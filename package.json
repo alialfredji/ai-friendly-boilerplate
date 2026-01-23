@@ -19,7 +19,10 @@
     "prepare": "husky"
   },
   "lint-staged": {
-    "*.{ts,tsx,mts,cts,js,jsx,json,jsonc}": ["biome check --write --no-errors-on-unmatched"],
+    "*.{ts,tsx,mts,cts,js,jsx,json,jsonc}": [
+      "biome check --write --no-errors-on-unmatched",
+      "bash -c 'tsc --noEmit'"
+    ],
     "*": ["secretlint"]
   },
   "keywords": [],

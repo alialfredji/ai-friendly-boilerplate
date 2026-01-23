@@ -1,5 +1,2 @@
-# Run lint-staged (includes biome check with auto-fix and secretlint)
+# Run lint-staged (includes biome check, secretlint, and type-check)
 pnpm lint-staged
-
-# Run full project type check
-pnpm type-check
