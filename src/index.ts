@@ -1,3 +1,4 @@
+// Test pre-commit hook
 function greet(name: string): string {
   return `Hello, ${name}!`;
 }

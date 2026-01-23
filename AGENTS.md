@@ -1,0 +1,1 @@
+- Always install packages using package manager "pnpm". Never add outdated packages.
