@@ -7,6 +7,10 @@ settings:
 importers:
 
   .:
+    dependencies:
+      '@alialfredji/hook-app':
+        specifier: ^1.0.4
+        version: 1.0.4
     devDependencies:
       '@biomejs/biome':
         specifier: 2.3.12
@@ -46,6 +50,9 @@ importers:
         version: 4.0.18(@types/node@25.0.10)(@vitest/ui@4.0.18)(tsx@4.21.0)(yaml@2.8.2)
 
 packages:
+
+  '@alialfredji/hook-app@1.0.4':
+    resolution: {integrity: sha512-jn8wrvSB4cLVqnb9WnYT9gtHvfMfiljk2jCanRgOM4Cl4lsmDh+HVy5+WjX+dtvNeQ7XohckXheSn5q0+akG2g==, tarball: https://npm.pkg.github.com/download/@alialfredji/hook-app/1.0.4/01729878057bdee668b2ebf86263c7fb402207b1}
 
   '@azu/format-text@1.0.2':
     resolution: {integrity: sha512-Swi4N7Edy1Eqq82GxgEECXSSLyn6GOb5htRFPzBDdUkECGXtlf12ynO5oJSpWKPwCaUssOu7NfhDcCWpIC6Ywg==}
@@ -1211,6 +1218,8 @@ packages:
     hasBin: true
 
 snapshots:
+
+  '@alialfredji/hook-app@1.0.4': {}
 
   '@azu/format-text@1.0.2': {}
 

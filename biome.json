@@ -5,8 +5,8 @@
   "formatter": {
     "enabled": true,
     "formatWithErrors": false,
-    "indentStyle": "space",
-    "indentWidth": 2,
+    "indentStyle": "tab",
+    "indentWidth": 4,
     "lineEnding": "lf",
     "lineWidth": 100,
     "attributePosition": "auto",
@@ -39,7 +39,7 @@
         "noUselessEscapeInRegex": "error",
         "noUselessThisAlias": "error",
         "noUselessTypeConstraint": "error",
-        "useLiteralKeys": "error",
+        "useLiteralKeys": "off",
         "useOptionalChain": "error"
       },
       "correctness": {
@@ -145,13 +145,13 @@
   },
   "javascript": {
     "formatter": {
-      "jsxQuoteStyle": "double",
+      "jsxQuoteStyle": "single",
       "quoteProperties": "asNeeded",
       "trailingCommas": "es5",
       "semicolons": "always",
       "arrowParentheses": "always",
       "bracketSameLine": false,
-      "quoteStyle": "double",
+      "quoteStyle": "single",
       "attributePosition": "auto",
       "bracketSpacing": true
     },
