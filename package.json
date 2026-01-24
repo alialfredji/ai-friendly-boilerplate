@@ -10,18 +10,24 @@
     "dev": "tsx src/index.ts",
     "start": "node dist/index.js",
     "type-check": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest watch",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest run --coverage",
+    "test:bench": "vitest bench",
     "lint": "biome lint .",
     "lint:fix": "biome lint --write .",
     "lint:staged": "lint-staged",
     "format": "biome format --write .",
     "format:check": "biome format .",
-    "check": "pnpm type-check && biome check .",
+    "check": "pnpm type-check && pnpm test && biome check .",
     "prepare": "husky"
   },
   "lint-staged": {
     "*.{ts,tsx,mts,cts,js,jsx,json,jsonc}": [
       "biome check --write --no-errors-on-unmatched",
-      "bash -c 'tsc --noEmit'"
+      "bash -c 'tsc --noEmit'",
+      "bash -c 'pnpm test -- --run'"
     ],
     "*": ["secretlint"]
   },
@@ -34,10 +40,13 @@
     "@secretlint/quick-start": "^11.3.0",
     "@secretlint/secretlint-rule-preset-recommend": "^11.3.0",
     "@types/node": "^25.0.10",
+    "@vitest/coverage-v8": "^4.0.18",
+    "@vitest/ui": "^4.0.18",
     "husky": "^9.1.7",
     "lint-staged": "^16.2.7",
     "secretlint": "^11.3.0",
     "tsx": "^4.21.0",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
   }
 }

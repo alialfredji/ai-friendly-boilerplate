@@ -21,6 +21,7 @@
       "!**/pnpm-lock.yaml",
       "!**/*.log",
       "!**/coverage",
+      "!**/.vitest",
       "!**/.env"
     ]
   },
@@ -132,7 +133,15 @@
         "useNamespaceKeyword": "error"
       }
     },
-    "includes": ["**", "!dist/", "!node_modules/", "!*.config.js", "!*.config.mjs"]
+    "includes": [
+      "**",
+      "!dist/",
+      "!node_modules/",
+      "!*.config.js",
+      "!*.config.mjs",
+      "!coverage/",
+      "!.vitest/"
+    ]
   },
   "javascript": {
     "formatter": {
