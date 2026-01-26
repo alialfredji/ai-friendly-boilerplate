@@ -5,9 +5,6 @@ This project is configured to work seamlessly with all major AI coding assistant
 ## Supported AI Tools
 
 - **OpenCode** - Uses `AGENTS.md` + `opencode.json`
-- **Cursor** - Uses `.cursorrules`
-- **GitHub Copilot** - Uses `.github/copilot-instructions.md`
-- **Claude Code** - Uses `AGENTS.md` (compatible)
 - **Any AI Agent** - Can read `AGENTS.md` for context
 
 ## Configuration Files
@@ -20,12 +17,6 @@ This project is configured to work seamlessly with all major AI coding assistant
   - Code standards and conventions
   - Common tasks and workflows
   - External documentation references
-
-- **`.cursorrules`** - Cursor IDE specific configuration (~8KB)
-  - Optimized for Cursor's format
-  - Hook App patterns and lifecycle
-  - TypeScript rules and naming conventions
-  - Quick reference guides
 
 - **`opencode.json`** - OpenCode structured configuration
   - JSON schema for IDE support
@@ -88,21 +79,6 @@ OpenCode reads:
 
 This modular approach keeps documentation organized and maintainable.
 
-### For Cursor
-
-Cursor reads `.cursorrules` which contains:
-- Concise project overview
-- Hook App essentials
-- TypeScript and package management rules
-- Development workflow
-
-### For GitHub Copilot
-
-Copilot reads `.github/copilot-instructions.md` which focuses on:
-- Code completion patterns
-- Template structures for features/services
-- Quick reference for common patterns
-
 ### For Other AI Tools
 
 Most AI coding assistants will read `AGENTS.md` as it follows common markdown documentation patterns.
@@ -139,7 +115,6 @@ Update these files when:
 
 1. **For high-level changes:** Update `AGENTS.md`
 2. **For detailed guides:** Update specific files in `docs/ai/`
-3. **For tool-specific needs:** Update `.cursorrules` or `.github/copilot-instructions.md`
 4. **Test changes:** Ask an AI assistant questions to verify they understand the updates
 
 ## Best Practices

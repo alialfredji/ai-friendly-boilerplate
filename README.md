@@ -52,16 +52,6 @@ pnpm start
 
 ```
 ai-friendly-boilerplate/
-├── .ai/                            # AI-related files
-│   ├── agents/                     # Specialized AI agents
-│   │   ├── README.md               # Agent usage guide
-│   │   ├── code-review.md          # Code review agent
-│   │   ├── testing.md              # Testing agent
-│   │   ├── documentation.md        # Documentation agent
-│   │   ├── architecture.md         # Architecture agent
-│   │   ├── performance.md          # Performance agent
-│   │   └── security.md             # Security agent
-│   └── CONVENTIONS.md              # Project coding conventions
 ├── src/
 │   ├── index.ts                    # Application entry point
 │   └── features/                   # Feature modules

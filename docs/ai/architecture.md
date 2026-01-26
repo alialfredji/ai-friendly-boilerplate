@@ -73,15 +73,13 @@ ai-friendly-boilerplate/
 │       └── common-tasks.md
 │
 ├── .github/                      # GitHub configuration
-│   ├── workflows/                # CI/CD pipelines
-│   │   └── ci.yml
-│   └── copilot-instructions.md   # GitHub Copilot instructions
+│   └── workflows/                # CI/CD pipelines
+│       └── ci.yml
 │
 ├── .husky/                       # Git hooks
 │   └── pre-commit                # Pre-commit validation
 │
 ├── AGENTS.md                     # AI agent instructions
-├── .cursorrules                  # Cursor IDE configuration
 ├── opencode.json                 # OpenCode configuration
 ├── package.json                  # Dependencies and scripts
 ├── tsconfig.json                 # TypeScript configuration
