@@ -142,7 +142,7 @@ The AI will:
 
 ## Additional Resources
 
-- Hook App Framework: https://github.com/alialfredji/hook-app
+- Hook App Framework: https://github.com/hook-app
 - Example Feature: `src/features/feature-example/index.ts`
 - Project README: `README.md`
 

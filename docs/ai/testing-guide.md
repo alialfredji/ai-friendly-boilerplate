@@ -377,7 +377,7 @@ it('should spy on function call', () => {
 
 ```typescript
 import { describe, it, expect, vi } from 'vitest';
-import hookApp from '@alialfredji/hook-app';
+import hookApp from '@hook-app';
 import myFeature from './my-feature.js';
 
 describe('MyFeature', () => {
@@ -403,7 +403,7 @@ describe('MyFeature', () => {
 
 ```typescript
 import { describe, it, expect, vi } from 'vitest';
-import hookApp from '@alialfredji/hook-app';
+import hookApp from '@hook-app';
 
 describe('CustomHooks', () => {
   it('should trigger and listen to custom hooks', async () => {

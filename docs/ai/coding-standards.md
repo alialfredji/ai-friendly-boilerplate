@@ -167,14 +167,14 @@ const SERVICE_NAME = 'database-connection';
 
 **DO:**
 ```typescript
-import hookApp from '@alialfredji/hook-app';
-import type { RegisterContext } from '@alialfredji/hook-app';
+import hookApp from '@hook-app';
+import type { RegisterContext } from '@hook-app';
 import myFeature from './features/my-feature/index.js';
 ```
 
 **DON'T:**
 ```typescript
-const hookApp = require('@alialfredji/hook-app'); // ❌ Never use require
+const hookApp = require('@hook-app'); // ❌ Never use require
 ```
 
 ### Import Extensions
@@ -207,7 +207,7 @@ Group imports in this order, with blank lines between groups:
 
 ```typescript
 // 1. External packages
-import hookApp from '@alialfredji/hook-app';
+import hookApp from '@hook-app';
 import { z } from 'zod';
 
 // 2. Internal modules
@@ -219,7 +219,7 @@ import { helper } from './helper.js';
 import { constants } from './constants.js';
 
 // 4. Type imports
-import type { RegisterContext } from '@alialfredji/hook-app';
+import type { RegisterContext } from '@hook-app';
 import type { User } from './types.js';
 ```
 
@@ -384,7 +384,7 @@ throw new Error('Database error');
 
 ```typescript
 // src/features/user-auth/index.ts
-import type { RegisterContext } from '@alialfredji/hook-app';
+import type { RegisterContext } from '@hook-app';
 
 const FEATURE_NAME = 'user-auth';
 
@@ -479,7 +479,7 @@ async function fetchUser(userId: string): Promise<User> {
 **Always follow this structure:**
 
 ```typescript
-import type { RegisterContext } from '@alialfredji/hook-app';
+import type { RegisterContext } from '@hook-app';
 
 const FEATURE_NAME = 'feature-name'; // kebab-case
 
@@ -604,7 +604,7 @@ yarn add package-name     # ❌ Never
 
 ```bash
 # Runtime dependency
-pnpm add @alialfredji/hook-app
+pnpm add @hook-app
 
 # Development dependency
 pnpm add -D vitest @types/node

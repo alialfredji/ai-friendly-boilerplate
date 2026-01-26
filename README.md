@@ -149,7 +149,7 @@ Follow the performance agent to optimize src/data/processor.ts
 
 ### Hook-App Framework
 
-This project uses [@alialfredji/hook-app](https://www.npmjs.com/package/@alialfredji/hook-app) for a hook-based architecture that allows features to communicate through events.
+This project uses [@hook-app](https://www.npmjs.com/package/@hook-app) for a hook-based architecture that allows features to communicate through events.
 
 ### Features
 
@@ -189,7 +189,7 @@ export default ({ registerAction, registerHook }: RegisterContext) => {
 
 2. Create an `index.ts` file with your feature logic:
    ```typescript
-   import type { RegisterContext } from '@alialfredji/hook-app';
+   import type { RegisterContext } from '@hook-app';
 
    const FEATURE_NAME = 'my-feature';
 
@@ -220,7 +220,7 @@ export default ({ registerAction, registerHook }: RegisterContext) => {
 - [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)
 - [Vitest Documentation](https://vitest.dev/)
 - [Biome Documentation](https://biomejs.dev/)
-- [Hook App Documentation](https://www.npmjs.com/package/@alialfredji/hook-app)
+- [Hook App Documentation](https://www.npmjs.com/package/@hook-app)
 
 ## License
 

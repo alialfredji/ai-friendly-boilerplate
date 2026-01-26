@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This is a **TypeScript Node.js boilerplate** built with the **Hook App framework** (@alialfredji/hook-app). The project demonstrates modern development practices with a modular, extensible architecture using WordPress-style hooks for building scalable applications.
+This is a **TypeScript Node.js boilerplate** built with the **Hook App framework** (@hook-app). The project demonstrates modern development practices with a modular, extensible architecture using WordPress-style hooks for building scalable applications.
 
 **Key Characteristics:**
 - TypeScript 5.9+ with strict mode enabled
@@ -14,7 +14,7 @@ This is a **TypeScript Node.js boilerplate** built with the **Hook App framework
 ## Technology Stack
 
 ### Core Framework
-- **@alialfredji/hook-app** (v1.0.4) - Dynamic framework with hooks system for building modular Node.js applications
+- **@hook-app** (v1.0.4) - Dynamic framework with hooks system for building modular Node.js applications
   - Provides lifecycle hooks, services, and features architecture
   - Enables traceable, debuggable, and extensible applications
   - WordPress-style hooks pattern for Node.js
@@ -72,7 +72,7 @@ Hook App executes these hooks in this specific order during boot:
 #### Feature Structure (Standard Pattern)
 
 ```typescript
-import type { RegisterContext } from '@alialfredji/hook-app';
+import type { RegisterContext } from '@hook-app';
 
 const FEATURE_NAME = 'my-feature';
 
@@ -122,7 +122,7 @@ export default ({ registerAction, registerHook, getConfig, setConfig, createHook
 Services follow the same structure but focus on infrastructure concerns:
 
 ```typescript
-import type { RegisterContext } from '@alialfredji/hook-app';
+import type { RegisterContext } from '@hook-app';
 
 const SERVICE_NAME = 'my-service';
 
@@ -441,6 +441,6 @@ For detailed guides, see the `docs/ai/` directory:
 
 ## Questions or Issues?
 
-- Check Hook App documentation: https://github.com/alialfredji/hook-app
+- Check Hook App documentation: https://github.com/hook-app
 - Review example feature: `src/features/feature-example/index.ts`
 - See detailed guides in `docs/ai/` directory

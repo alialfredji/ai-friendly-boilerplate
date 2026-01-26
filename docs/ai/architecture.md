@@ -95,7 +95,7 @@ ai-friendly-boilerplate/
 The main entry point initializes the Hook App with settings, services, and features:
 
 ```typescript
-import hookApp from '@alialfredji/hook-app';
+import hookApp from '@hook-app';
 import featureExample from './features/feature-example/index.js';
 
 hookApp({
@@ -148,7 +148,7 @@ src/features/user-auth/
 
 **Example Feature:**
 ```typescript
-import type { RegisterContext } from '@alialfredji/hook-app';
+import type { RegisterContext } from '@hook-app';
 
 const FEATURE_NAME = 'user-auth';
 
@@ -194,7 +194,7 @@ src/services/database/
 
 **Example Service:**
 ```typescript
-import type { RegisterContext } from '@alialfredji/hook-app';
+import type { RegisterContext } from '@hook-app';
 
 const SERVICE_NAME = 'database';
 
@@ -528,7 +528,7 @@ test/features/user-auth/index.test.ts ← Tests here
 ### Testing Hooks and Features
 
 ```typescript
-import hookApp from '@alialfredji/hook-app';
+import hookApp from '@hook-app';
 import { vi } from 'vitest';
 
 it('should execute feature during lifecycle', async () => {

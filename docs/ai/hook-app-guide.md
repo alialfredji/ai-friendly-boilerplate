@@ -4,7 +4,7 @@
 
 Hook App is a dynamic framework for Node.js that brings WordPress-style hooks to your applications. It enables you to build modular, traceable, and extensible applications through a lifecycle-based architecture with hooks, actions, services, and features.
 
-**Repository:** https://github.com/alialfredji/hook-app  
+**Repository:** https://github.com/hook-app  
 **Version:** 1.0.4  
 **License:** ISC
 
@@ -215,7 +215,7 @@ registerAction('transform', (value: number) => value * 2);  // 15 * 2 = 30
 ### Standard Feature Pattern
 
 ```typescript
-import type { RegisterContext } from '@alialfredji/hook-app';
+import type { RegisterContext } from '@hook-app';
 
 const FEATURE_NAME = 'my-feature';
 
@@ -290,7 +290,7 @@ export default ({ registerAction, registerHook, getConfig, setConfig, createHook
 ### Standard Service Pattern
 
 ```typescript
-import type { RegisterContext } from '@alialfredji/hook-app';
+import type { RegisterContext } from '@hook-app';
 
 const SERVICE_NAME = 'database';
 
@@ -566,7 +566,7 @@ export default ({ registerAction, registerHook }: RegisterContext) => {
 ### Enable Tracing
 
 ```typescript
-import hookApp from '@alialfredji/hook-app';
+import hookApp from '@hook-app';
 
 await hookApp({
   features: [myFeature],
@@ -632,7 +632,7 @@ hookApp({
 
 ```typescript
 import { describe, it, expect, vi } from 'vitest';
-import hookApp from '@alialfredji/hook-app';
+import hookApp from '@hook-app';
 import myFeature from './my-feature.js';
 
 describe('MyFeature', () => {

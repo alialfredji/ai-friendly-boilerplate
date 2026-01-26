@@ -30,7 +30,7 @@ mkdir -p src/features/my-feature
 Create `src/features/my-feature/index.ts`:
 
 ```typescript
-import type { RegisterContext } from '@alialfredji/hook-app';
+import type { RegisterContext } from '@hook-app';
 
 const FEATURE_NAME = 'my-feature';
 
@@ -79,7 +79,7 @@ Create `src/features/my-feature/index.test.ts`:
 
 ```typescript
 import { describe, it, expect, vi } from 'vitest';
-import hookApp from '@alialfredji/hook-app';
+import hookApp from '@hook-app';
 import myFeature from './index.js';
 
 describe('MyFeature', () => {
@@ -106,7 +106,7 @@ describe('MyFeature', () => {
 In `src/index.ts`:
 
 ```typescript
-import hookApp from '@alialfredji/hook-app';
+import hookApp from '@hook-app';
 import featureExample from './features/feature-example/index.js';
 import myFeature from './features/my-feature/index.js'; // Add this
 
@@ -157,7 +157,7 @@ mkdir -p src/services/my-service
 Create `src/services/my-service/index.ts`:
 
 ```typescript
-import type { RegisterContext } from '@alialfredji/hook-app';
+import type { RegisterContext } from '@hook-app';
 
 const SERVICE_NAME = 'my-service';
 
@@ -216,7 +216,7 @@ Create `src/services/my-service/index.test.ts`:
 
 ```typescript
 import { describe, it, expect } from 'vitest';
-import hookApp from '@alialfredji/hook-app';
+import hookApp from '@hook-app';
 import myService from './index.js';
 
 describe('MyService', () => {
@@ -247,7 +247,7 @@ describe('MyService', () => {
 In `src/index.ts`:
 
 ```typescript
-import hookApp from '@alialfredji/hook-app';
+import hookApp from '@hook-app';
 import myService from './services/my-service/index.js'; // Add this
 import featureExample from './features/feature-example/index.js';
 
@@ -860,5 +860,5 @@ If you're stuck:
 1. Check this common tasks guide
 2. Review the detailed documentation in `docs/ai/`
 3. Check the example feature in `src/features/feature-example/`
-4. Review Hook App documentation: https://github.com/alialfredji/hook-app
+4. Review Hook App documentation: https://github.com/hook-app
 5. Run with tracing enabled to see execution flow
