@@ -1,4 +1,4 @@
-import hookApp from '@alialfredji/hook-app';
+import hookApp from 'hook-app';
 import featureExample from './features/feature-example/index.js';
 
 hookApp({

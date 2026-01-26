@@ -8,9 +8,9 @@ importers:
 
   .:
     dependencies:
-      '@alialfredji/hook-app':
-        specifier: ^1.0.4
-        version: 1.0.4
+      hook-app:
+        specifier: ^1.0.0
+        version: 1.0.0
     devDependencies:
       '@biomejs/biome':
         specifier: 2.3.12
@@ -50,9 +50,6 @@ importers:
         version: 4.0.18(@types/node@25.0.10)(@vitest/ui@4.0.18)(tsx@4.21.0)(yaml@2.8.2)
 
 packages:
-
-  '@alialfredji/hook-app@1.0.4':
-    resolution: {integrity: sha512-jn8wrvSB4cLVqnb9WnYT9gtHvfMfiljk2jCanRgOM4Cl4lsmDh+HVy5+WjX+dtvNeQ7XohckXheSn5q0+akG2g==, tarball: https://npm.pkg.github.com/download/@alialfredji/hook-app/1.0.4/01729878057bdee668b2ebf86263c7fb402207b1}
 
   '@azu/format-text@1.0.2':
     resolution: {integrity: sha512-Swi4N7Edy1Eqq82GxgEECXSSLyn6GOb5htRFPzBDdUkECGXtlf12ynO5oJSpWKPwCaUssOu7NfhDcCWpIC6Ywg==}
@@ -746,6 +743,9 @@ packages:
     resolution: {integrity: sha512-EykJT/Q1KjTWctppgIAgfSO0tKVuZUjhgMr17kqTumMl6Afv3EISleU7qZUzoXDFTAHTDC4NOoG/ZxU3EvlMPQ==}
     engines: {node: '>=8'}
 
+  hook-app@1.0.0:
+    resolution: {integrity: sha512-SbDf2t8kASmRpWopzRc59YP0mpRdrpbccTkq7JP7/6awlE8n+dSlUKIZqYMzeMsNcR3Vjpv2hLWGiPQ68XKGfw==}
+
   hosted-git-info@7.0.2:
     resolution: {integrity: sha512-puUZAUKT5m8Zzvs72XWy3HtvVbTWljRE66cP60bxJzAqf2DgICo7lYTY2IHUmLnNpjYvw5bvmoHvPc0QO2a62w==}
     engines: {node: ^16.14.0 || >=18.0.0}
@@ -1218,8 +1218,6 @@ packages:
     hasBin: true
 
 snapshots:
-
-  '@alialfredji/hook-app@1.0.4': {}
 
   '@azu/format-text@1.0.2': {}
 
@@ -1819,6 +1817,8 @@ snapshots:
       unicorn-magic: 0.3.0
 
   has-flag@4.0.0: {}
+
+  hook-app@1.0.0: {}
 
   hosted-git-info@7.0.2:
     dependencies:

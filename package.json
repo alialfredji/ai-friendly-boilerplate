@@ -50,6 +50,6 @@
     "vitest": "^4.0.18"
   },
   "dependencies": {
-    "@alialfredji/hook-app": "^1.0.4"
+    "hook-app": "^1.0.0"
   }
 }
